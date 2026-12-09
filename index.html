@@ -63,9 +63,15 @@ body {
 .linkedin, .github, .instagram, .facebook, .email {
     width: 48px;
     height: 48px;
+}
+
+.blog {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
 }/*Permite introduzir o mesmo css em todas as classes, separando sua seleção por virgula "*/
 
-.borda, .bordagithub, .bordainstagram, .bordafacebook, .bordaemail {
+.borda, .bordagithub, .bordablog, .bordainstagram, .bordafacebook, .bordaemail {
     background-color: rgb(17, 17, 22);
     width: min(400px, 90%);
     display: flex;
@@ -80,7 +86,7 @@ body {
     cursor: pointer;
 }
 
-.borda:hover, .bordagithub:hover, .bordainstagram:hover, .bordafacebook:hover, .bordaemail:hover {
+.borda:hover, .bordagithub:hover, .bordablog:hover, .bordainstagram:hover, .bordafacebook:hover, .bordaemail:hover {
     border-color: rgba(255, 255, 255, 0.6);
     transform: scale(1.02);
 }
@@ -122,6 +128,13 @@ body {
         <li>GITHUB</li>
             <a href="https://github.com/HenriqueeK">
             <img class="github" src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="logo do Github">
+        </a>
+    </section>
+
+    <section class="bordablog">
+        <li>BLOG</li>
+            <a href="https://blog.henriquek.com.br/">
+            <img class="blog" src="https://blog.henriquek.com.br/logo.png" alt="Logo do blog HK">
         </a>
     </section>
 
